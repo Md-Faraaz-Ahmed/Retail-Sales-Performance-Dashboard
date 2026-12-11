@@ -25,7 +25,9 @@ The dashboard helps users explore business performance through interactive visua
 
 ## Dataset Description
 
-The project uses a multi-year retail sales dataset covering the period from 2022 to 2025.
+The project uses a synthetic multi-year retail sales dataset covering the period from 2022 to 2025.
+
+The dataset was created and provided by my trainer for educational and portfolio purposes, with permission to share publicly.
 
 The data model includes:
 
@@ -101,9 +103,9 @@ The project uses DAX measures to calculate business performance metrics, includi
 ## How to Use
 
 1. Download the Power BI report (`.pbix`) from the repository.
-2. Download the dataset if it is included and permitted for redistribution.
+2. Download the Excel dataset.
 3. Open the `.pbix` file using Power BI Desktop.
-4. Refresh the data if required.
+4. If required, update the dataset file path in Power Query and refresh the data.
 5. Explore the dashboard using the available filters and drillthrough functionality.
 
 ## Author
