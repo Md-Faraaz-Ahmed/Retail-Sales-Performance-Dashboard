@@ -90,7 +90,13 @@ The project uses DAX measures to calculate business performance metrics, includi
 
 ## Project Screenshots
 
-Screenshots of the dashboard will be added here.
+### 1. Retail Sales Performance Dashboard
+
+![Retail Sales Performance Dashboard](Screenshots/dashboard-overview.png)
+
+### 2. Category Performance Analysis
+
+![Category Performance Analysis](Screenshots/category-performance.png)
 
 ## How to Use
 
